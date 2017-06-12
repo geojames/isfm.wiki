@@ -1,1 +1,1 @@
-# Mark I - Wired ISfM
+# Wired ISfM
