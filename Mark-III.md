@@ -1,4 +1,4 @@
-# Wireless - 433 MHz ISM radio link
+# Wireless - 434 MHz ISM radio link
 
 ### Receiver Parts List
 * 1 x ATTINY 85-20PU - [Digikey](https://www.digikey.com/product-detail/en/microchip-technology/ATTINY85-20PU/ATTINY85-20PU-ND/735469)
