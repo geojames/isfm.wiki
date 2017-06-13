@@ -13,3 +13,10 @@
   * USB Mini B Plugs - [Digikey](https://www.digikey.com/product-detail/en/hirose-electric-co-ltd/UX40A-MB-5P/H2958-ND/597534) or [Adafruit](https://www.adafruit.com/product/1389)
   * minimum 2 conductor wire - [example from Digikey](https://www.digikey.com/product-detail/en/alpha-wire/1172C-SL005/A120-100-ND/204532) or [example from Digikey](https://www.digikey.com/product-detail/en/alpha-wire/1174C-SL005/A122-100-ND/204538)
     * 8-conductor Cat-5/ethernet works too
+
+## Construction
+1. Cut a long strip of the perfboard  
+   width - 4 holes, with half-holes on either side (~0.6" or 1.5cm) - )OOOO(  
+   length - mine is 13.5cm (5.25")  
+2. 
+![](http://i.imgur.com/t0h9i5Ls.jpg)
