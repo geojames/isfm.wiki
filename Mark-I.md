@@ -11,5 +11,5 @@
   * For custom length cables:
   * USB A Plugs - [Digikey](https://www.digikey.com/product-detail/en/assmann-wsw-components/A-USBPA-2/AE10637-ND/2170553) or [Adafruit](https://www.adafruit.com/product/1387)
   * USB Mini B Plugs - [Digikey](https://www.digikey.com/product-detail/en/hirose-electric-co-ltd/UX40A-MB-5P/H2958-ND/597534) or [Adafruit](https://www.adafruit.com/product/1389)
-  * minimum 4 conductor wire - [example from Digikey](https://www.digikey.com/product-detail/en/alpha-wire/1174C-SL005/A122-100-ND/204538)
+  * minimum 2 conductor wire - [example from Digikey](https://www.digikey.com/product-detail/en/alpha-wire/1172C-SL005/A120-100-ND/204532) or [example from Digikey](https://www.digikey.com/product-detail/en/alpha-wire/1174C-SL005/A122-100-ND/204538)
     * 8-conductor Cat-5/ethernet works too
