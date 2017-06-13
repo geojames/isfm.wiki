@@ -15,7 +15,7 @@
 * 1 x USB Cable Mini-B Plug
   * USB Mini B Plugs - [Digikey](https://www.digikey.com/product-detail/en/hirose-electric-co-ltd/UX40A-MB-5P/H2958-ND/597534) or [Adafruit](https://www.adafruit.com/product/1389)
   * minimum 2 conductor wire - [example from Digikey](https://www.digikey.com/product-detail/en/alpha-wire/1172C-SL005/A120-100-ND/204532) or [example from Digikey](https://www.digikey.com/product-detail/en/alpha-wire/1174C-SL005/A122-100-ND/204538)
-* Additional Things:
+#### Additional Things:
   * 3 x 2-pin JST-PH cable - [Adafruit](https://www.adafruit.com/product/261)
     * or construct your own JST-PH plug connections [Digikey](https://www.digikey.com/product-detail/en/jst-sales-america-inc/PHR-2/455-1165-ND/608607)
   * 3 x 2-pin JST-PH receptacles - [Digikey](https://www.digikey.com/products/en?mpart=S2B-PH-K-S%28LF%29%28SN%29&v=455)
