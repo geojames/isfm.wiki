@@ -19,4 +19,4 @@
    width - 4 holes, with half-holes on either side (~0.6" or 1.5cm) - )OOOO(  
    length - mine is 13.5cm (5.25")  
 2. 
-![](http://i.imgur.com/t0h9i5Ls.jpg)
+[![]](http://i.imgur.com/t0h9i5Ls.jpg)
