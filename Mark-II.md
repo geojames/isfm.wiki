@@ -1,6 +1,6 @@
 # Wireless - Midland radio link
 
-### Parts List
+### Parts List (per camera)
 * 1 x ATTINY 85-20PU - [Digikey](https://www.digikey.com/product-detail/en/microchip-technology/ATTINY85-20PU/ATTINY85-20PU-ND/735469)
 * 1 x DIP socket - [Digikey](https://www.digikey.com/product-detail/en/assmann-wsw-components/A-08-LC-TT/AE9986-ND/821740) 
 * 1 x Step-up Voltage Converter - [Sparkfun](https://www.sparkfun.com/products/10968)
