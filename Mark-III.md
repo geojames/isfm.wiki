@@ -28,4 +28,5 @@
 * 1 x 1µF Capacitor (0805 size) - [Digikey](https://www.digikey.com/product-detail/en/yageo/CC0805KKX7R7BB105/311-1365-1-ND/2103149)
 
 #### Additional Things:
-  * 1 x [TinyAVR programmer from Sparkfun](https://www.sparkfun.com/products/11801)
+* 1 x [TinyAVR programmer from Sparkfun](https://www.sparkfun.com/products/11801)
+* Solid core wire for antennas
