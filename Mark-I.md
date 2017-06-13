@@ -26,9 +26,11 @@
    ![](http://i.imgur.com/dF9La4hm.jpg)
 4. Solder the pins and wires to the underside of the board.
 5. Solder in a screw terminal on one end of the board and add jumper wires to connect to each side of the USB receptacles. Polarity does not matter, just keep track of it. I usually use a black permanent marker to color the "Ground" side.
+6. **OPTIONAL** _(but recommended)_: cover the back of the perfboard (soldered connections) with something to prevent electrical shorts. Silicone, hot glue, epoxy...
 
 ## Trigger Construction
 1. Cut another piece of perfboard: 1"/2.5cm wide, 2.5"(6cm) long  
    [![](http://i.imgur.com/X8tpjocm.jpg)](http://imgur.com/X8tpjoc)  [![](http://i.imgur.com/0kOoj5cm.jpg)](http://imgur.com/0kOoj5c)  
 2. Follow the wiring diagram below, the exact positions are not important
 3. Once all the connections are made (soldered), affix the battery back on the back of the perfboard using your favorite adhesive (e.g. hot glue, epoxy)
+  * carry some of the adhesive over to the front to tack down the battery wires and give some strain relief.
